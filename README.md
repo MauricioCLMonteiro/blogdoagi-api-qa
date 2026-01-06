@@ -1,11 +1,11 @@
-# 🐶 Dog API - Testes Automatizados
+# API - Testes Automatizados
 
-### 📋 Objetivo
+### Objetivo
 Validar os endpoints da [Dog API](https://dog.ceo/dog-api/) garantindo integridade, formato e comportamento esperado.
 
 ---
 
-### ⚙️ Stack Técnica
+### Stack Técnica
 - **Linguagem:** Java 17  
 - **Framework de Teste:** JUnit 5  
 - **API Testing:** RestAssured  
@@ -14,7 +14,7 @@ Validar os endpoints da [Dog API](https://dog.ceo/dog-api/) garantindo integrida
 
 ---
 
-### 🚀 Como Executar
+### Como Executar
 1. Clone o repositório  
    ```bash
    git clone https://github.com/MauricioCLMonteiro/dog-api-tests.git
@@ -34,7 +34,7 @@ Validar os endpoints da [Dog API](https://dog.ceo/dog-api/) garantindo integrida
 
 ---
 
-### 🧪 Endpoints Testados
+### Endpoints Testados
 | Método | Endpoint | Descrição |
 |:--------|:-----------|:-----------|
 | GET | `/breeds/list/all` | Lista todas as raças |
@@ -43,5 +43,5 @@ Validar os endpoints da [Dog API](https://dog.ceo/dog-api/) garantindo integrida
 
 ---
 
-### 🧠 Autor
-Desenvolvido por [Seu Nome]
+### Autor
+Desenvolvido por Mauricio Cordeiro Lyrio Monteiro
