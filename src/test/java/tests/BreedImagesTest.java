@@ -23,7 +23,6 @@ public class BreedImagesTest extends BaseTest {
                     .body("message", not(empty()))
                     .body("message[0]", containsString("https://images.dog.ceo/breeds/"))
                     .extract().response();
-
         System.out.println(response.prettyPrint());
     }
 }

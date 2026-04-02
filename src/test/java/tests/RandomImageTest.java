@@ -8,7 +8,6 @@ import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
 
 public class RandomImageTest extends BaseTest {
-
     @Test
     @Description("Valida que o endpoint /breeds/image/random retorna uma imagem aleatória válida")
     void testRandomImage() {

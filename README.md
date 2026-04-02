@@ -43,5 +43,5 @@ Validar os endpoints da [Dog API](https://dog.ceo/dog-api/) garantindo integrida
 
 ---
 
-### Autor
-Desenvolvido por Mauricio Cordeiro Lyrio Monteiro
+### Autor:
+Desenvolvido por Mauricio Cordeiro Lyrio Monteiro - 02/04/2026

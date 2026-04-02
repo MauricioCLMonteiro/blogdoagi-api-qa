@@ -8,5 +8,6 @@ public class BaseTest {
     @BeforeAll
     static void setup() {
         RestAssured.baseURI = "https://dog.ceo/api";
+        
     }
 }

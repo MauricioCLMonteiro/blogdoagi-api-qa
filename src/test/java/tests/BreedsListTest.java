@@ -21,7 +21,6 @@ public class BreedsListTest extends BaseTest {
                     .body("status", equalTo("success"))
                     .body("message", notNullValue())
                     .extract().response();
-
         System.out.println(response.prettyPrint());
     }
 }
